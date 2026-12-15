@@ -1,0 +1,6 @@
+/rk_hw_codec
+/mpp_jpegdec_test
+*.o
+__pycache__/
+*.pyc
+.DS_Store

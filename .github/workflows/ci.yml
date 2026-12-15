@@ -1,0 +1,13 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  script-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check shell scripts
+        run: bash -n run_all.sh scripts/rk3588_codec_probe.sh scripts/rk3588_encode_my_images.sh scripts/rk3588_jpeg_codec_images.sh
